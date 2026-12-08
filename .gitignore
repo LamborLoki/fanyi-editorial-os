@@ -1,0 +1,18 @@
+# Never commit author attribution / private credentials
+tools/署名.json
+
+# Book working directories & outputs
+PG*/
+book/
+out/
+staging/
+*.epub
+*.zip
+schedule.md
+gutenberg_library/
+
+# Python & OS artifacts
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
